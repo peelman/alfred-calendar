@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>us.peelman.alfred.calendar</string>
+	<key>category</key>
+	<string>Productivity</string>
+	<key>connections</key>
+	<dict>
+		<key>A1B2C3D4-0E5F-4A6B-8C7D-9E0F1A2B3C4D</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>8D4F2A6B-1C3E-4F5A-9B7C-2E1D3F4A5B6C</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>C7D8E9F0-1A2B-4C3D-8E4F-5A6B7C8D9E0F</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>8D4F2A6B-1C3E-4F5A-9B7C-2E1D3F4A5B6C</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>D2E3F4A5-6B7C-4D8E-9F0A-1B2C3D4E5F6A</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>8D4F2A6B-1C3E-4F5A-9B7C-2E1D3F4A5B6C</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>E3F4A5B6-7C8D-4E9F-A0B1-2C3D4E5F6A7B</string>
+				<key>modifiers</key>
+				<integer>1048576</integer>
+				<key>modifiersubtext</key>
+				<string>Copy day name / week number</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>E3F4A5B6-7C8D-4E9F-A0B1-2C3D4E5F6A7B</string>
+				<key>modifiers</key>
+				<integer>524288</integer>
+				<key>modifiersubtext</key>
+				<string>Copy day of month / start date</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>E3F4A5B6-7C8D-4E9F-A0B1-2C3D4E5F6A7B</string>
+				<key>modifiers</key>
+				<integer>262144</integer>
+				<key>modifiersubtext</key>
+				<string>Copy day of year / range</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>E3F4A5B6-7C8D-4E9F-A0B1-2C3D4E5F6A7B</string>
+				<key>modifiers</key>
+				<integer>131072</integer>
+				<key>modifiersubtext</key>
+				<string>Copy ISO date</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>createdby</key>
+	<string>Nick Peelman</string>
+	<key>description</key>
+	<string>Show a week, month or year calendar grid in Alfred</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>Calendar</string>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>launchmode</key>
+				<integer>0</integer>
+				<key>path</key>
+				<string>calendar.alfredui</string>
+				<key>stackview</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.userinterface.alfredui</string>
+			<key>uid</key>
+			<string>8D4F2A6B-1C3E-4F5A-9B7C-2E1D3F4A5B6C</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>triggerid</key>
+				<string>show</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.external</string>
+			<key>uid</key>
+			<string>A1B2C3D4-0E5F-4A6B-8C7D-9E0F1A2B3C4D</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>action</key>
+				<integer>0</integer>
+				<key>argument</key>
+				<integer>0</integer>
+				<key>argumenttext</key>
+				<string>month</string>
+				<key>focusedappvariable</key>
+				<false/>
+				<key>focusedappvariablename</key>
+				<string></string>
+				<key>hotkey</key>
+				<integer>0</integer>
+				<key>hotmod</key>
+				<integer>0</integer>
+				<key>hotstring</key>
+				<string></string>
+				<key>leftcursor</key>
+				<false/>
+				<key>modsmode</key>
+				<integer>0</integer>
+				<key>relatedAppsMode</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.hotkey</string>
+			<key>uid</key>
+			<string>C7D8E9F0-1A2B-4C3D-8E4F-5A6B7C8D9E0F</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<false/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>cal</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>Working out dates…</string>
+				<key>script</key>
+				<string>./calendar.alfredui/scripts/cal.py --filter "$1"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>month · week · year · days · weeks · tue · 23rd · 2026-11-23</string>
+				<key>title</key>
+				<string>Calendar</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>D2E3F4A5-6B7C-4D8E-9F0A-1B2C3D4E5F6A</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>autopaste</key>
+				<false/>
+				<key>clipboardtext</key>
+				<string>{query}</string>
+				<key>ignoredynamicplaceholders</key>
+				<false/>
+				<key>transient</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.clipboard</string>
+			<key>uid</key>
+			<string>E3F4A5B6-7C8D-4E9F-A0B1-2C3D4E5F6A7B</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+	</array>
+	<key>readme</key>
+	<string>Type `cal` for a menu, or go straight to a view or a list.
+
+Grid views (open inside Alfred):
+  cal month 2 · cal week -1 · cal year · cal next week · cal m 2026-11-23 (highlights that day)
+  Inside the view: ⌘← ⌘→ move · ⌘↑ ⌘↓ zoom week/month/year · ⌘1 ⌘2 ⌘3 pick a view · ⌘T today · esc back to Alfred
+  Click a day to open it in Calendar.app; click a month in the year view to open that month.
+
+Lists (result rows; ↩ opens the grid at that date):
+  cal days [n]      today and the previous n days (default 7)
+  cal tue [n]       the last n Tuesdays (any weekday name)
+  cal 23rd          the 23rd of the surrounding months
+  cal 2026-11-23    one specific date
+  cal weeks [n]     recent weeks with week numbers · cal months [n] recent months
+  Use +n for the future (cal days +5, cal tue +3, cal weeks +2). Without a number the nearest date is on top;
+  with a number (10, -10 or +10) the farthest date is on top.
+  ⌘ copies the day name / week number, ⌥ the day of month / start date, ⌃ the day of year / range, ⇧ the ISO date, ⌘C the ISO date.
+
+Workflow configuration: first day of the week (Sunday or Monday).</string>
+	<key>uidata</key>
+	<dict>
+		<key>8D4F2A6B-1C3E-4F5A-9B7C-2E1D3F4A5B6C</key>
+		<dict>
+			<key>xpos</key>
+			<integer>320</integer>
+			<key>ypos</key>
+			<integer>170</integer>
+		</dict>
+		<key>A1B2C3D4-0E5F-4A6B-8C7D-9E0F1A2B3C4D</key>
+		<dict>
+			<key>xpos</key>
+			<integer>40</integer>
+			<key>ypos</key>
+			<integer>170</integer>
+		</dict>
+		<key>C7D8E9F0-1A2B-4C3D-8E4F-5A6B7C8D9E0F</key>
+		<dict>
+			<key>xpos</key>
+			<integer>40</integer>
+			<key>ypos</key>
+			<integer>290</integer>
+		</dict>
+		<key>D2E3F4A5-6B7C-4D8E-9F0A-1B2C3D4E5F6A</key>
+		<dict>
+			<key>xpos</key>
+			<integer>40</integer>
+			<key>ypos</key>
+			<integer>50</integer>
+		</dict>
+		<key>E3F4A5B6-7C8D-4E9F-A0B1-2C3D4E5F6A7B</key>
+		<dict>
+			<key>xpos</key>
+			<integer>320</integer>
+			<key>ypos</key>
+			<integer>50</integer>
+		</dict>
+	</dict>
+	<key>userconfigurationconfig</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>sunday</string>
+				<key>pairs</key>
+				<array>
+					<array>
+						<string>Sunday</string>
+						<string>sunday</string>
+					</array>
+					<array>
+						<string>Monday</string>
+						<string>monday</string>
+					</array>
+				</array>
+			</dict>
+			<key>description</key>
+			<string>First day of the week in the grid.</string>
+			<key>label</key>
+			<string>Week starts on</string>
+			<key>type</key>
+			<string>popupbutton</string>
+			<key>variable</key>
+			<string>week_start</string>
+		</dict>
+	</array>
+	<key>variablesdontexport</key>
+	<array/>
+	<key>version</key>
+	<string>1.0.0</string>
+	<key>webaddress</key>
+	<string>https://github.com/peelman/alfred-calendar</string>
+</dict>
+</plist>

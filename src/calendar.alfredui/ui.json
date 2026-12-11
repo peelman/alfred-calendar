@@ -1,0 +1,46 @@
+{
+  "bundleid": "us.peelman.alfred.calendar",
+  "variablesconfig": {
+    "query": {
+      "src": "args[0]",
+      "default": ""
+    }
+  },
+  "window": {
+    "padding": 12,
+    "root": {
+      "type": "view",
+      "id": "root",
+      "layout": "stack",
+      "events": [
+        {
+          "triggers": "preload",
+          "action": {
+            "type": "script",
+            "src": "./scripts/cal.py",
+            "args": [
+              "{var:query}",
+              "",
+              "{const:week_start}"
+            ]
+          }
+        }
+      ],
+      "components": [
+        {
+          "type": "view",
+          "id": "content",
+          "layout": "stack",
+          "components": [
+            {
+              "type": "label",
+              "text": "Loading calendar…",
+              "textalign": "centre",
+              "opacity": 0.6
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
