@@ -4,6 +4,8 @@ A calendar for [Alfred 6](https://www.alfredapp.com). Type `cal` and get a week,
 
 Built on Alfred 6's native [Alfred UI](https://www.alfredapp.com/help/alfredui/) toolkit, so the grid is a real view with keyboard navigation, not a text approximation. No dependencies beyond macOS's bundled Python 3.
 
+![The week grid inside Alfred](images/week.png)
+
 ## Grid views
 
 | Query | Shows |
@@ -25,9 +27,13 @@ Inside the grid:
 
 Switching views keeps your place: zooming out from a week shows its month, zooming in on a month shows its first week (or the current week if today is in it). Click any day to open it in Calendar.app; click a month in the year view to open that month.
 
+![The year grid](images/year.png)
+
 ## Lists
 
 These render as ordinary result rows. <kbd>↩</kbd> opens the grid at that date.
+
+![cal tue listing recent Tuesdays](images/weekday.png)
 
 | Query | Shows |
 | --- | --- |
@@ -49,6 +55,8 @@ Every day row shows the relative distance ("3 days ago"), day of year, ISO week 
 * <kbd>⌘</kbd><kbd>C</kbd> ISO date, <kbd>⌘</kbd><kbd>L</kbd> the long date in Large Type
 
 A bare `cal` shows a menu of the above.
+
+![cal days listing recent days](images/days.png)
 
 ## Configuration
 
